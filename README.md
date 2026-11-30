@@ -3,7 +3,7 @@
 A full web-based billing and operations system for water utilities, covering meter reading, billing, payments, collections, and disconnections. It is built with **Laravel** and **currently in production use** at a municipal water district in the Philippines.
 
 > 🔒 **Source code is private** because this is a client project. This repository is a showcase only.
-> Screenshots use demo data. **A live demo walkthrough is available on request.**
+> Client names and real figures are blurred in the screenshots. **A live demo walkthrough is available on request.**
 
 ---
 
@@ -67,13 +67,17 @@ A full web-based billing and operations system for water utilities, covering met
 
 ## 📸 Screenshots
 
-| Dashboard | Billing |
-|---|---|
-| _coming soon_ | _coming soon_ |
+**Dashboard**: collections, expenses, unpaid accounts, notices, and charts at a glance
+![Dashboard](screenshots/dashboard.png)
 
-| Payments | Customer Portal |
-|---|---|
-| _coming soon_ | _coming soon_ |
+**Login**
+![Login](screenshots/login.png)
+
+**Data Backup**: SQL backup, CSV export, and scheduled auto-backups
+![Data Backup](screenshots/backup.png)
+
+**Theme Settings**: switchable color themes
+![Theme Settings](screenshots/themes.png)
 
 ---
 
